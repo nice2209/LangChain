@@ -1,0 +1,12 @@
+인공지능(AI) 소개
+
+인공지능(Artificial Intelligence)은 인간의 학습능력, 추론능력, 지각능력을 
+인공적으로 구현한 컴퓨터 시스템입니다.
+
+주요 분야:
+1. 머신러닝 (Machine Learning)
+2. 딥러닝 (Deep Learning)
+3. 자연어 처리 (NLP)
+4. 컴퓨터 비전 (Computer Vision)
+
+AI는 다양한 산업에서 활용되고 있으며, 미래 기술의 핵심입니다.

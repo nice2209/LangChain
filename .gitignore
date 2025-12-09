@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+
+# Vector database
+chroma_db/
+
+# Chat history
+chat_history.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

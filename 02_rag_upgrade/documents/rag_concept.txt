@@ -1,0 +1,28 @@
+RAG (Retrieval-Augmented Generation) 개념
+
+RAG는 대규모 언어 모델(LLM)의 성능을 향상시키는 기술입니다.
+
+RAG의 작동 원리:
+
+1. 검색 (Retrieval)
+   - 사용자 질문과 관련된 문서를 데이터베이스에서 검색
+   - 벡터 유사도를 사용하여 가장 관련성 높은 문서 선택
+
+2. 증강 (Augmentation)
+   - 검색된 문서를 프롬프트에 추가
+   - LLM에게 맥락(context) 제공
+
+3. 생성 (Generation)
+   - LLM이 제공된 문서를 참고하여 답변 생성
+   - 사실에 기반한 정확한 답변 가능
+
+RAG의 장점:
+- 최신 정보: LLM 학습 데이터에 없는 최신 정보 제공 가능
+- 정확성: 실제 문서 기반으로 답변하므로 환각(hallucination) 감소
+- 출처 제공: 답변의 근거가 되는 문서 출처 표시 가능
+- 커스터마이징: 회사 내부 문서 등 특정 도메인 지식 활용 가능
+
+구현 도구:
+- LangChain: RAG 파이프라인 구축 프레임워크
+- ChromaDB, Pinecone: 벡터 데이터베이스
+- OpenAI, Ollama: LLM 모델

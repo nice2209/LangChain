@@ -1,0 +1,43 @@
+LangChain 프레임워크
+
+LangChain은 LLM 애플리케이션 개발을 위한 강력한 프레임워크입니다.
+
+주요 구성요소:
+
+1. Models
+다양한 LLM과 통합:
+- OpenAI GPT
+- Anthropic Claude
+- Ollama (로컬 LLM)
+- Google Gemini
+
+2. Prompts
+프롬프트 관리:
+- PromptTemplate: 변수 치환 가능한 템플릿
+- ChatPromptTemplate: 대화형 프롬프트
+- FewShotPromptTemplate: 예제 기반 프롬프트
+
+3. Chains (LCEL)
+컴포넌트 연결:
+- 파이프 연산자(|)를 사용한 체인
+- RunnableSequence: 순차 실행
+- RunnableParallel: 병렬 실행
+
+4. Memory
+대화 기억:
+- ConversationBufferMemory: 전체 대화 저장
+- ConversationWindowMemory: 최근 N개 저장
+- ConversationSummaryMemory: 요약 저장
+
+5. Agents
+자율 작업:
+- Tool 사용
+- 스스로 판단하여 작업 수행
+- 검색, 계산, API 호출 등
+
+활용 사례:
+- 챗봇 개발
+- 문서 질의응답 (RAG)
+- 코드 생성
+- 데이터 분석
+- 자동화 작업
